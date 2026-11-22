@@ -71,6 +71,8 @@ cad-spatial-analysis/
 
 没有对象级读取能力时，也可以对 PDF 或图片进行受限的视觉分析，但报告必须明确证据降级和读取限制。
 
-## 许可
+## 使用与分发许可
 
-本项目采用 MIT License，详见 [LICENSE](LICENSE)。
+允许免费安装、内部调整、用于收费项目及交付项目成果。免费分享修改版时须标明修改情况并保留声明。未经书面许可，不得出售本许可涵盖的 Skill 或修改版，也不得将其捆绑在付费产品中交付。 完整条款见 [LICENSE](LICENSE)。
+
+[此前按 MIT 发布的内容](https://github.com/YK999671/cad-spatial-analysis/tree/fbe39088e71ea31f87d51fcd55b753fa9d2ab000)继续遵循 [MIT 原文](LICENSE-MIT)。新版限制仅适用于授权更新后的新增原创部分。
